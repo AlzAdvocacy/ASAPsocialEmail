@@ -333,7 +333,7 @@ var SUBJECTS = [
   { t: "Your post can help pass the ASAP Act", p: "Direct Ask" },
   { t: "I have a quick favor to ask", p: "Personal" },
   { t: "Post for the ASAP Act before the year ends", p: "Clock" },
-  { t: "The ASAP Act has 230+ House cosponsors", p: "News" },
+  { t: "The ASAP Act has 240+ House cosponsors", p: "News" },
   { t: "Already scrolling? Make this your first stop", p: "Invokes a Moment" },
   { t: "We built something new for you", p: "Info Gap" },
   { t: "From my desk to your feed", p: "Personal" },
@@ -421,7 +421,7 @@ var BODIES = [
   { title: "Strategy Update", tone: "Strategy",
     top: ["Quick update on the ASAP Act, and the one thing that would help most right now: **a post from you on social media, shared with our new social tool.**",
           "The year-end package is our best shot at getting the ASAP Act signed into law this year, and Congress is deciding what goes in it now."],
-    mid: ["**Where things stand:** The bill has more than 230 bipartisan cosponsors in the House and more than 55 in the Senate. In September, the House Ways and Means Committee voted unanimously to advance it.",
+    mid: ["**Where things stand:** The bill has more than 240 bipartisan cosponsors in the House and more than 55 in the Senate. In September, the House Ways and Means Committee voted unanimously to advance it.",
           "**What the bill does:** Under current law, Medicare can't cover any screening test for diseases that cause dementia. The ASAP Act clears that barrier without mandating coverage, which opens a path for Medicare to cover blood-based screening tests that can help detect Alzheimer's early.",
           "**What your post does:** It puts the ASAP Act in front of your friends, family, and neighbors, and it adds [State] to the public support behind the bill while the package is being written."],
     close: "It only takes a few minutes. Click the button below to share your post." },
@@ -482,7 +482,7 @@ var BODIES = [
     mid: ["Here's what we've built together:",
           ["In a single year, nearly 20,000 advocates took more than 125,000 actions with us",
            "This spring, advocates made more than 6,500 calls in support of the ASAP Act",
-           "The bill now has more than 230 bipartisan cosponsors in the House and more than 55 in the Senate",
+           "The bill now has more than 240 bipartisan cosponsors in the House and more than 55 in the Senate",
            "The House Ways and Means Committee advanced it unanimously in September"],
           "A post from you takes that momentum public. It shows everyone who follows you that [State] is still paying attention as Congress decides what goes into the package."],
     close: "Click the button below to add your post to that momentum." },
@@ -510,7 +510,7 @@ var BODIES = [
   { title: "A Few Weeks Left", tone: "Serious",
     top: ["There are only a few weeks left in the year, and Congress is deciding right now what gets done before it ends. **Please share a post about the ASAP Act using our new social tool.**",
           "The year-end package is our best shot at getting the ASAP Act signed into law this year."],
-    mid: ["This bill has come a long way. It has more than 230 bipartisan cosponsors in the House and more than 55 in the Senate, and it cleared the House Ways and Means Committee unanimously in September.",
+    mid: ["This bill has come a long way. It has more than 240 bipartisan cosponsors in the House and more than 55 in the Senate, and it cleared the House Ways and Means Committee unanimously in September.",
           "Any bill that doesn't pass before this Congress wraps up has to start over next year. That's why the next few weeks matter so much, and why I'm asking for your post now.",
           "A post takes a few minutes. It reminds everyone who follows you that earlier answers are within reach."],
     close: "Click the button below to share your post while there's still time to make it count." },
@@ -521,7 +521,7 @@ var BODIES = [
            "**What the bill does:** It clears the barrier that keeps Medicare from covering screening tests for diseases that cause dementia, opening a path to coverage for blood tests that can help detect Alzheimer's early",
            "**What your post does:** It puts the ASAP Act in front of your friends, family, and neighbors, and adds [State] to the public support behind the bill",
            "**How it works:** Click the button, pick a post, add a line of your own if you'd like, and share it",
-           "**Where it stands:** More than 230 bipartisan cosponsors in the House, more than 55 in the Senate, and a unanimous vote in the House Ways and Means Committee in September"]],
+           "**Where it stands:** More than 240 bipartisan cosponsors in the House, more than 55 in the Senate, and a unanimous vote in the House Ways and Means Committee in September"]],
     close: "Ready when you are. Click the button below to share your post." },
   { title: "Gratitude First", tone: "Warm",
     top: ["Thank you for showing up for families facing Alzheimer's in [State] this year. I have one ask this week: **share a post about the ASAP Act using our new social tool.**",
@@ -859,13 +859,13 @@ var HEADERS = [
       ctx.save(); ctx.translate(72 + w1 + 46, base - 20); ctx.rotate(0.06); ctx.fillText("TAP.", 0, 0); ctx.restore();
       drawText(ctx, f, 72, top + cap + 64, C.white);
     } },
-  { title: "Bipartisan and Growing", slug: "bipartisan-and-growing", alt: "The ASAP Act is bipartisan and growing, with more than 230 House cosponsors and more than 55 Senate cosponsors.",
+  { title: "Bipartisan and Growing", slug: "bipartisan-and-growing", alt: "The ASAP Act is bipartisan and growing, with more than 240 House cosponsors and more than 55 Senate cosponsors.",
     draw: function (ctx) {
       fill(ctx, C.white);
       var f = fit(ctx, "THE ASAP ACT IS BIPARTISAN AND GROWING", { maxW: 470, maxH: 250, maxSize: 82, maxLines: 4 });
       drawText(ctx, f, 72, centerTop(46, H - 140, f.h), C.purple);
       var lh = 72; lockup(ctx, "color", 72, H - 46 - lh, lh);
-      var ns = fit(ctx, "230+", { maxW: 270 - 56, maxH: 140, maxSize: 140, maxLines: 1 }).size;
+      var ns = fit(ctx, "240+", { maxW: 270 - 56, maxH: 140, maxSize: 140, maxLines: 1 }).size;
       function tile(x, bg, num, label) {
         var tw = 270, th = 360, ty = (H - th) / 2;
         rr(ctx, x, ty, tw, th, 24); ctx.fillStyle = bg; ctx.fill();
@@ -874,7 +874,7 @@ var HEADERS = [
         var l = fit(ctx, label, { maxW: tw - 56, maxH: 96, maxSize: 40, maxLines: 2, weight: 700 });
         drawText(ctx, l, x + 28, ty + th - 46 - l.h, C.white);
       }
-      tile(600, C.purple, "230+", "HOUSE COSPONSORS");
+      tile(600, C.purple, "240+", "HOUSE COSPONSORS");
       tile(890, C.deep, "55+", "SENATE COSPONSORS");
     } },
   { title: "For the People We Love", slug: "for-the-people-we-love", photo: true, alt: "For the people we love. Two snapshots: a family laughing together on a couch and an older couple smiling outdoors.",
