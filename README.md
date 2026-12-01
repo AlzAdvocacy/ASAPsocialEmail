@@ -9,6 +9,8 @@ Everything lives in `index.html`. There is no build step. Open the file in a bro
 1. **Add the social tool link.** Near the top of the main script in `index.html`, set `SOCIAL_URL` to the live link. Both buttons in every email point there. While it is empty, the builder shows an `[Add social tool link]` placeholder and tells staff to use the link Home Office Advocacy shares.
 2. **Get the copy approved.** The subject lines, bodies, buttons, and P.S. lines are a draft library. The bill facts and numbers are carried over from the approved call-ask copy and need a fresh check before sending.
 
+3. **Check the timing language.** Every subject line and body is written as an urgent, year-end ask: Congress is deciding what goes into the year-end package now, only a few weeks are left in the year, and a bill that doesn't pass before this Congress wraps up has to start over next year. No specific date is named. If the package is set, or the calendar changes, the copy needs an update before anyone sends it. Several bodies also say each post tags the advocate's representative, which matches the social tool as of December 1, 2026.
+
 ## Where the Content Lives
 
 All in the main script of `index.html`:
